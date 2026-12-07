@@ -1,0 +1,6 @@
+id_pracownika,Imię,Nazwisko,Stanowisko,Wiek,Pensja,Nowe_stanowisko,Nowa_pensja
+1,Anna,Kowalska,Manager,35,8000,,
+2,Jan,Nowak,Programista,28,4500,Senior Programista,7500.0
+3,Katarzyna,Wiśniewska,Konsultant,40,6000,,
+4,Tomasz,Kaczmarek,Programista,30,5500,Tech Lead,8500.0
+5,Michał,Zieliński,Manager,45,7000,,
